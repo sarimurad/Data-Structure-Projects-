@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1718194318 source:c:\users\hp\desktop\proj4\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

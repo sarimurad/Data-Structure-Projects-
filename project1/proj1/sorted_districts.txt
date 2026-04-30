@@ -1,0 +1,9 @@
+Gaza District, Population= 70000 
+Jabalia, 20000
+Beithanoon, 50000
+Hebron District, Population= 140000 
+Halhul, 40000
+Dura, 100000
+Tobas District, Population= 645 
+Opugvb, 90
+Abc, 555
